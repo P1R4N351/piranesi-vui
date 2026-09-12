@@ -12,4 +12,9 @@
 #               and verified only when present; absence is a NOTE, not a failure,
 #               because the path is host-dependent.
 repo      adapters/hall-display/web/ds
+external  /home/s/Piranesi/openclaw/workspace/infra/vui-kiosk/web/ds
+# ^ the vui-kiosk phylotypic CORE (2026-09-12): every kiosk node (maru, vivid-unit,
+#   images) derives its web/ds from THIS copy via infra/vui-kiosk/differentiate.sh,
+#   so the seed path below is now a derived copy of a derived copy -- kept listed
+#   because build.sh still writes it and verify must see it move in lockstep.
 external  /home/s/Piranesi/openclaw/workspace/state/contrib-staging/vivid-unit-seed/interface-payload/opt/piranesi/vui-kiosk/web/ds
